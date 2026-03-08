@@ -1,15 +1,15 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+export const inter = Inter({
   subsets: ["latin"],
-});
+  variable: "--font-inter"
+})
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+export const fraunces = Fraunces({
   subsets: ["latin"],
-});
+  variable: "--font-fraunces"
+})
 
 export const metadata = {
   title: "Create Next App",
@@ -20,7 +20,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${inter.variable} ${fraunces.variable} antialiased`}
       >
         {children}
       </body>
